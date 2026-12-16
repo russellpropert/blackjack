@@ -15,7 +15,7 @@ class Game(ClearScreen):
 
   def check_blackjack(self, dealer_hand, player_hand):
     if player_hand.is_blackjack() and dealer_hand.is_blackjack():
-      check_blackjack_game_end_message = 'Both players have a blackjack. es.'
+      check_blackjack_game_end_message = 'Both players have a blackjack. Push.'
       self.statistics['pushes'] += 1
       self.statistics['dealer_blackjacks'] += 1
       self.statistics['player_blackjacks'] += 1
@@ -63,7 +63,7 @@ class Game(ClearScreen):
       check_winner_game_end_message = 'Push.'
       self.statistics['pushes'] += 1
     return check_winner_game_end_message
-  
+
   def show_statistics(self):
     self.clear_screen()
     print(f'Player Wins: {self.statistics['player_wins']}')
@@ -72,7 +72,7 @@ class Game(ClearScreen):
     print(f'Player Blackjacks: {self.statistics['player_blackjacks']}')
     print(f'Dealer Blackjacks: {self.statistics['dealer_blackjacks']}')
     input('Press return to exit.')
-  
+
   def play(self):
     game_number = 0
     games_to_play = 0
@@ -110,7 +110,7 @@ class Game(ClearScreen):
       # Player's turn
       choice = 0
       error = False
-      
+
       while not game_end_message and player_hand.get_value() < 21 and choice != 2:
         try:
           if not error:
@@ -122,7 +122,7 @@ class Game(ClearScreen):
             error = True
         except:
           error = True
-        
+
         if choice == 1:
           player_hand.add_card(deck.deal(1))
           game_end_message = self.check_bust(dealer_hand, player_hand)
@@ -135,7 +135,7 @@ class Game(ClearScreen):
         game_end_message = self.check_bust(dealer_hand, player_hand)
         if game_end_message:
           table.display_table(game_end_message)
-      
+
       # Game over
       if not game_end_message:
         game_end_message = self.check_winner(dealer_hand, player_hand)
