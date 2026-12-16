@@ -84,7 +84,7 @@ class Game(ClearScreen):
     while games_to_play <= 0:
       try:
         games_to_play = int(input('How many games would you like to play? '))
-      except:
+      except ValueError:
         print('The input needs to be a positive number.')
 
     while game_number < games_to_play:
@@ -120,7 +120,7 @@ class Game(ClearScreen):
             choice = int(input('Invalid entry. Please enter 1 for hit or 2 for stand: '))
           if choice not in [1, 2]:
             error = True
-        except:
+        except ValueError:
           error = True
 
         if choice == 1:
