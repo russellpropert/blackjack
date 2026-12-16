@@ -6,6 +6,8 @@ This was the final project for freeCodeCamp's [Python for Beginners](https://www
 ![Screenshot of the blackjack game running in a terminal.](https://d239iudnqz2nm2.cloudfront.net/github/blackjack/readme/blackjack-screenshot.png)
 
 ## Modifications to the Original Project
+GitHub for the original course code: [https://github.com/beaucarnes/course-code/blob/main/python/blackjack.py](https://github.com/beaucarnes/course-code/blob/main/python/blackjack.py)
+
 - Handled having more than one ace in a hand.
 - Let the dealer finish their hand when the player reaches 21 instead of ending the round.
 - Added a Table class for displaying the hands on screen.
