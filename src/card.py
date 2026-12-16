@@ -4,4 +4,4 @@ class Card():
     self.rank = rank
 
   def __str__(self):
-    return f'{self.rank['rank']} of {self.suit}'
+    return f'{self.rank["rank"]} of {self.suit}'

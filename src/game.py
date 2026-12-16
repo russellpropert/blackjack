@@ -66,11 +66,11 @@ class Game(ClearScreen):
 
   def show_statistics(self):
     self.clear_screen()
-    print(f'Player Wins: {self.statistics['player_wins']}')
-    print(f'Dealer Wins: {self.statistics['dealer_wins']}')
-    print(f'Pushes: {self.statistics['pushes']}')
-    print(f'Player Blackjacks: {self.statistics['player_blackjacks']}')
-    print(f'Dealer Blackjacks: {self.statistics['dealer_blackjacks']}')
+    print(f'Player Wins: {self.statistics["player_wins"]}')
+    print(f'Dealer Wins: {self.statistics["dealer_wins"]}')
+    print(f'Pushes: {self.statistics["pushes"]}')
+    print(f'Player Blackjacks: {self.statistics["player_blackjacks"]}')
+    print(f'Dealer Blackjacks: {self.statistics["dealer_blackjacks"]}')
     input('Press return to exit.')
 
   def play(self):

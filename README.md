@@ -16,7 +16,7 @@ GitHub for the original course code: [https://github.com/beaucarnes/course-code/
 - Divided the project's classes into individual modules.
 
 ## How To Run
-You will need Python 3.12 or later installed. You can download Python at [python.org](https://www.python.org/).
+You will need Python 3.9 or later installed. You can download Python at [python.org](https://www.python.org/).
 
 1. Open your terminal window.
 2. Navigate to the folder you cloned this project to.
