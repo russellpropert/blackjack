@@ -84,8 +84,10 @@ class Game(ClearScreen):
     while games_to_play <= 0:
       try:
         games_to_play = int(input('How many games would you like to play? '))
+        if games_to_play < 1:
+          raise ValueError
       except ValueError:
-        print('The input needs to be a positive number.')
+        print('The input needs to be a positive whole number.')
 
     while game_number < games_to_play:
       game_number += 1
