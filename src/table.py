@@ -15,7 +15,7 @@ class Table:
         print()
         print(f"Game {self.game_number} of {self.games_to_play}")
         print("*" * number_of_asterisks)
-        self.dealer_hand.display(show_all_dealer_cards)
+        self.dealer_hand.display(show_all_dealer_cards=show_all_dealer_cards)
         print()
         self.player_hand.display()
         print("*" * number_of_asterisks)

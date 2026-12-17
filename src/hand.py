@@ -1,5 +1,5 @@
 class Hand:
-    def __init__(self, dealer=False):
+    def __init__(self, *, dealer=False):
         self.cards = []
         self.dealer = dealer
 
@@ -23,7 +23,7 @@ class Hand:
     def is_bust(self):
         return self.get_value() > 21
 
-    def display(self, show_all_dealer_cards=False):
+    def display(self, *, show_all_dealer_cards=False):
         print(f"""{"Dealer's" if self.dealer else "Your"} hand:""")
         for index, card in enumerate(self.cards):
             if index == 0 and self.dealer and not show_all_dealer_cards:
