@@ -1,7 +1,7 @@
 from src.card import Card
 import random
 
-class Deck():
+class Deck:
   def __init__(self):
     self.cards = []
     suits = ['Spades', 'Hearts', 'Diamonds', 'Clubs']
