@@ -30,8 +30,8 @@ class Deck():
       random.shuffle(self.cards)
 
   def deal(self, number):
-      cards_dealt = []
-      for n in range(number):
-        if len(self.cards) > 0:
-          cards_dealt.append(self.cards.pop())
-      return cards_dealt
+    cards_dealt = []
+    for n in range(number):
+      if len(self.cards) > 0:
+        cards_dealt.append(self.cards.pop())
+    return cards_dealt
