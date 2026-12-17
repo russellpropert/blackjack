@@ -32,5 +32,5 @@ class Hand:
         print('Hidden')
       else:
         print(card)
-    if not self.dealer or self.dealer and show_all_dealer_cards:
+    if not self.dealer or show_all_dealer_cards:
       print(f'Value: {self.get_value()}')
