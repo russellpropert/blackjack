@@ -102,8 +102,8 @@ class Game:
             table = Table(game_number, games_to_play, dealer_hand, player_hand)
 
             # Deal cards
-            dealer_hand.add_card(deck.deal(2))
-            player_hand.add_card(deck.deal(2))
+            dealer_hand.add_cards(deck.deal(2))
+            player_hand.add_cards(deck.deal(2))
 
             # Check for blackjack
             game_end_message = self.check_blackjack(dealer_hand, player_hand)
@@ -131,7 +131,7 @@ class Game:
                     choice = 0
 
                 if choice == 1:
-                    player_hand.add_card(deck.deal(1))
+                    player_hand.add_cards(deck.deal(1))
                     game_end_message = self.check_bust(dealer_hand, player_hand)
                     if player_hand.get_value() != 21:
                         table.display_table(game_end_message)
@@ -142,7 +142,7 @@ class Game:
                 and dealer_hand.get_value() < 17
                 and dealer_hand.get_value() <= player_hand.get_value()
             ):
-                dealer_hand.add_card(deck.deal(1))
+                dealer_hand.add_cards(deck.deal(1))
                 game_end_message = self.check_bust(dealer_hand, player_hand)
                 if game_end_message:
                     table.display_table(game_end_message)

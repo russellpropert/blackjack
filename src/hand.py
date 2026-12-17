@@ -3,8 +3,8 @@ class Hand:
         self.cards = []
         self.dealer = dealer
 
-    def add_card(self, card_list: list):
-        self.cards.extend(card_list)
+    def add_cards(self, cards: list):
+        self.cards.extend(cards)
 
     def get_value(self):
         value = sum(card.rank["value"] for card in self.cards)
