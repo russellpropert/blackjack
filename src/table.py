@@ -9,10 +9,7 @@ class Table:
 
   def display_table(self, game_end_message):
     clear_screen()
-    if game_end_message:
-      show_all_dealer_cards = True
-    else:
-      show_all_dealer_cards = False
+    show_all_dealer_cards = bool(game_end_message)
     number_of_asterisks = 15
     print()
     print(f'Game {self.game_number} of {self.games_to_play}')
