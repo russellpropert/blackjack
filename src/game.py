@@ -124,6 +124,7 @@ class Game:
             error = True
         except ValueError:
           error = True
+          choice = 0
 
         if choice == 1:
           player_hand.add_card(deck.deal(1))
