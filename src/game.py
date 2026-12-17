@@ -1,7 +1,7 @@
-from src.hand import Hand
-from src.deck import Deck
-from src.table import Table
 from src.clear_screen import clear_screen
+from src.deck import Deck
+from src.hand import Hand
+from src.table import Table
 
 
 class Game:

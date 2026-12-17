@@ -1,5 +1,6 @@
-from src.card import Card
 import random
+
+from src.card import Card
 
 
 class Deck:
