@@ -59,7 +59,7 @@ class Game:
     elif dealer_hand.get_value() > player_hand.get_value():
       check_winner_game_end_message = 'Dealer wins.'
       self.statistics['dealer_wins'] += 1
-    elif player_hand.get_value() == dealer_hand.get_value():
+    else:
       check_winner_game_end_message = 'Push.'
       self.statistics['pushes'] += 1
     return check_winner_game_end_message
