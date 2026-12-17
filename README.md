@@ -11,7 +11,6 @@ GitHub for the original course code: [https://github.com/beaucarnes/course-code/
 - Handled having more than one ace in a hand.
 - Let the dealer finish their hand when the player reaches 21 instead of ending the round.
 - Added a Table class for displaying the hands on screen.
-- Added inheritance to the project by creating a ClearScreen class inherited by the Game and Table classes to clear the screen between game events.
 - Added a statistics screen to the end of the game flow to see how many games the dealer and player won, how many pushes there were, and how many blackjacks the dealer and player had.
 - Divided the project's classes into individual modules.
 

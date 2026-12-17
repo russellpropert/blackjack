@@ -1,9 +1,9 @@
-from src.clearScreen import ClearScreen
 from src.hand import Hand
 from src.deck import Deck
 from src.table import Table
+from src.clear_screen import clear_screen
 
-class Game(ClearScreen):
+class Game:
   def __init__(self):
     self.statistics = {
       'player_wins': 0,
@@ -65,7 +65,7 @@ class Game(ClearScreen):
     return check_winner_game_end_message
 
   def show_statistics(self):
-    self.clear_screen()
+    clear_screen()
     print(f'Player Wins: {self.statistics["player_wins"]}')
     print(f'Dealer Wins: {self.statistics["dealer_wins"]}')
     print(f'Pushes: {self.statistics["pushes"]}')
@@ -79,7 +79,7 @@ class Game(ClearScreen):
     game_end_message = ''
 
     # Clear screen
-    self.clear_screen()
+    clear_screen()
 
     while games_to_play <= 0:
       try:
