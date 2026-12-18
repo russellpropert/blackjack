@@ -97,7 +97,7 @@ class Game:
             deck.shuffle()
 
             player_hand = Hand()
-            dealer_hand = Hand(dealer=True)
+            dealer_hand = Hand(is_dealer=True)
 
             table = Table(game_number, games_to_play, dealer_hand, player_hand)
 

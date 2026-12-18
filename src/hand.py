@@ -1,7 +1,7 @@
 class Hand:
-    def __init__(self, *, dealer=False):
+    def __init__(self, *, is_dealer=False):
         self.cards = []
-        self.dealer = dealer
+        self.is_dealer = is_dealer
 
     def add_cards(self, cards: list):
         self.cards.extend(cards)
@@ -24,11 +24,11 @@ class Hand:
         return self.get_value() > 21
 
     def display(self, *, show_all_dealer_cards=False):
-        print(f"""{"Dealer's" if self.dealer else "Your"} hand:""")
+        print(f"""{"Dealer's" if self.is_dealer else "Your"} hand:""")
         for index, card in enumerate(self.cards):
-            if index == 0 and self.dealer and not show_all_dealer_cards:
+            if index == 0 and self.is_dealer and not show_all_dealer_cards:
                 print("Hidden")
             else:
                 print(card)
-        if not self.dealer or show_all_dealer_cards:
+        if not self.is_dealer or show_all_dealer_cards:
             print(f"Value: {self.get_value()}")
