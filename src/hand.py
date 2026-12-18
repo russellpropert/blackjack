@@ -7,8 +7,8 @@ class Hand:
         self.cards.extend(cards)
 
     def get_value(self):
-        value = sum(card.rank["value"] for card in self.cards)
-        aces = sum(card.rank["rank"] == "A" for card in self.cards)
+        value = sum(card.value for card in self.cards)
+        aces = sum(card.rank == "A" for card in self.cards)
         while aces and value > 21:
             value -= 10
             aces -= 1
