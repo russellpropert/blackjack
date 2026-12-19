@@ -14,8 +14,9 @@ The original course code can be found [here on GitHub](https://github.com/beauca
 - Added a statistics screen to the end of the game to see how many games the dealer and player won, how many pushes there were, and how many blackjacks the dealer and player had.
 - Divided the project's classes into individual modules.
 - Added unit tests for the Hand class using the unittest module.
-- Used Ruff for linting and consistent formatting.
 - Made the game exit cleanly on Ctrl+C or Ctrl+D.
+- Used Ruff for linting and consistent formatting.
+- Added type hints and checked with Pyright in strict mode.
 
 ## How To Run
 You will need Python 3.9 or later installed. You can download Python at [python.org](https://www.python.org/).
