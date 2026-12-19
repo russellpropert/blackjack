@@ -1,12 +1,22 @@
+from typing import TypedDict
+
 from src.clear_screen import clear_screen
 from src.deck import Deck
 from src.hand import Hand
 from src.table import Table
 
 
+class Statistics(TypedDict):
+    player_wins: int
+    dealer_wins: int
+    pushes: int
+    player_blackjacks: int
+    dealer_blackjacks: int
+
+
 class Game:
     def __init__(self) -> None:
-        self.statistics = {
+        self.statistics: Statistics = {
             "player_wins": 0,
             "dealer_wins": 0,
             "pushes": 0,
