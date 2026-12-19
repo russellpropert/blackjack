@@ -5,7 +5,7 @@ from src.table import Table
 
 
 class Game:
-    def __init__(self):
+    def __init__(self) -> None:
         self.statistics = {
             "player_wins": 0,
             "dealer_wins": 0,
@@ -14,7 +14,7 @@ class Game:
             "dealer_blackjacks": 0,
         }
 
-    def check_blackjack(self, dealer_hand, player_hand):
+    def check_blackjack(self, dealer_hand: Hand, player_hand: Hand) -> str:
         if player_hand.is_blackjack() and dealer_hand.is_blackjack():
             check_blackjack_game_end_message = "Both players have a blackjack. Push."
             self.statistics["pushes"] += 1
@@ -32,7 +32,7 @@ class Game:
             check_blackjack_game_end_message = ""
         return check_blackjack_game_end_message
 
-    def check_bust(self, dealer_hand, player_hand):
+    def check_bust(self, dealer_hand: Hand, player_hand: Hand) -> str:
         if player_hand.is_bust():
             check_bust_game_end_message = "You busted. Dealer wins."
             self.statistics["dealer_wins"] += 1
@@ -43,7 +43,7 @@ class Game:
             check_bust_game_end_message = ""
         return check_bust_game_end_message
 
-    def check_winner(self, dealer_hand, player_hand):
+    def check_winner(self, dealer_hand: Hand, player_hand: Hand) -> str:
         if player_hand.is_21() and dealer_hand.is_21():
             check_winner_game_end_message = "Both players have 21. Push."
             self.statistics["pushes"] += 1
@@ -64,7 +64,7 @@ class Game:
             self.statistics["pushes"] += 1
         return check_winner_game_end_message
 
-    def show_statistics(self):
+    def show_statistics(self) -> None:
         clear_screen()
         print(f"Player Wins: {self.statistics['player_wins']}")
         print(f"Dealer Wins: {self.statistics['dealer_wins']}")
@@ -73,12 +73,11 @@ class Game:
         print(f"Dealer Blackjacks: {self.statistics['dealer_blackjacks']}")
         input("Press return to exit.")
 
-    def play(self):
+    def play(self) -> None:
         game_number = 0
         games_to_play = 0
         game_end_message = ""
 
-        # Clear screen
         clear_screen()
 
         while games_to_play <= 0:

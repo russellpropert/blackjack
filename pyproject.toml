@@ -3,3 +3,7 @@ target-version = "py39"
 
 [tool.ruff.lint]
 extend-select = ["I", "B", "SIM", "FBT"]   # import order, bugbear, simplify, boolean trap
+
+[tool.pyright]
+pythonVersion = "3.9"
+typeCheckingMode = "strict"
